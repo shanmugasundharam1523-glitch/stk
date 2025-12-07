@@ -18,7 +18,7 @@ jobs:
         with:
           aws-access-key-id: ${{ AKIAXDVMLW5FECTDGTCW }}
           aws-secret-access-key: ${{ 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 }}
-          aws-region: US East (N. Virginia) us-east-1
+          aws-region: 
 
       # Step 3: Sync files to S3 bucket
       - name: Sync Files to S3
